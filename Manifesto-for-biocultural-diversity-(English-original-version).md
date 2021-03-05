@@ -13,30 +13,24 @@ Understanding the interconnectedness of nature and society is critical to dealin
 adapting to it and managing for resilience. The current economic system is a system of extraction that
 does not envision an end to our resources. The accumulative effects of this extractionism affect
 biocultural diversity. Moreover, it denies seeing ourselves as species and part of the ecosystem.
+
 Governments, public and private entities and the entire society need to be accountable for their actions,
 transparent about their practices and switch to new visions and positive strategies. They need to care
 about the materiality of natural resources, the meanings and narratives of these materials for different
 cultures. For this specific challenge, we propose:
-● Create a production-related label for cultural diversity and biodiversity (for example comparing
-indigineous and preserved land valances in relation to monocultures, or diversity of people’s
 
-cultures and backgrounds in companies).
-● Create specific template programs for organizations to become labelled, after practical actions in
-terms of preserving biodiversity and cultural diversity.
-● Formalize a broad biocultural diversity definition and a quantitative index accordingly (building up
-on existing indexes like Entropy, Shannon Index, Simpson Index, Berger-Parker, etc).
-● Promote research on the redistribution and cost of biocultural preservation into the price of final
-products (cultural products, commodities, food, etc).
-● Develop policies for preserving the cultural standpoints of stakeholders in a sustainable economic
-negotiation, making sure no ecosystem is left out with a representative culture.
-● Incentivize private and public organizations for adopting the UN’s Sustainable Development
-Goals related to biocultural diversity.
-● Explore the viability of how biosystem impact, redistribution, governance and taxation could be
-embedded into new crypto-currencies.
-● Promote and contribute to research and documentation of global initiatives on biocultural diversity
-for replicating practices in other places.
-● Create concrete actions of interaction and dialogue in local environments.
-Education and awareness
+* Create a production-related label for cultural diversity and biodiversity (for example comparing indigineous and preserved land valances in relation to monocultures, or diversity of people’s cultures and backgrounds in companies).
+* Create specific template programs for organizations to become labelled, after practical actions in terms of preserving biodiversity and cultural diversity.
+* Formalize a broad biocultural diversity definition and a quantitative index accordingly (building up on existing indexes like Entropy, Shannon Index, Simpson Index, Berger-Parker, etc).
+* Promote research on the redistribution and cost of biocultural preservation into the price of final products (cultural products, commodities, food, etc).
+* Develop policies for preserving the cultural standpoints of stakeholders in a sustainable economic negotiation, making sure no ecosystem is left out with a representative culture.
+* Incentivize private and public organizations for adopting the UN’s Sustainable Development Goals related to biocultural diversity.
+* Explore the viability of how biosystem impact, redistribution, governance and taxation could be embedded into new crypto-currencies.
+* Promote and contribute to research and documentation of global initiatives on biocultural diversity for replicating practices in other places.
+* Create concrete actions of interaction and dialogue in local environments.
+
+# Education and awareness
+
 In today’s society, there is a pressing need to foster the understanding, awareness and critical reflection
 of the interplay with culture and language related to diversity, and in this sense education is key to reach
 across generations. Education as a structural and social process should not be understood as a vertical
