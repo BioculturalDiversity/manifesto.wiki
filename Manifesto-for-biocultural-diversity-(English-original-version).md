@@ -31,61 +31,23 @@ cultures. For this specific challenge, we propose:
 
 # Education and awareness
 
-In today’s society, there is a pressing need to foster the understanding, awareness and critical reflection
-of the interplay with culture and language related to diversity, and in this sense education is key to reach
-across generations. Education as a structural and social process should not be understood as a vertical
-operation (‘knowledge holders’ vs. ‘knowledge demanders’), but as a horizontal and shared circulation of
-practices and knowledge, including every individual and every group, regardless of their situation in
-society. In our understanding, education is a means of sharing practices and knowledge in a
-collaborative and a transcontextual ethics approach. In this perspective, increasing awareness on
-diversity by means of education is a must, as it needs to be understood as a given that can be beneficial
-as part of every citizen’s education.
-Education also is to be connected to the notion of transmission, especially the transmission of diverse
-practices and knowledge already existing within different cultural and social groups, including indigenous
-people -and not only limited to scholars, teachers or people who are perceived as legitimate by systems
-of accreditation and acknowledgement. In this sense, wider awareness on biological, cultural and
-linguistic diversity involves several different stakeholders. The main concepts addressed by education
+In today’s society, there is a pressing need to foster the understanding, awareness and critical reflection of the interplay with culture and language related to diversity, and in this sense education is key to reach across generations. Education as a structural and social process should not be understood as a vertical operation (‘knowledge holders’ vs. ‘knowledge demanders’), but as a horizontal and shared circulation of practices and knowledge, including every individual and every group, regardless of their situation in society. In our understanding, education is a means of sharing practices and knowledge in a collaborative and a transcontextual ethics approach. In this perspective, increasing awareness on diversity by means of education is a must, as it needs to be understood as a given that can be beneficial as part of every citizen’s education.
+
+Education also is to be connected to the notion of transmission, especially the transmission of diverse practices and knowledge already existing within different cultural and social groups, including indigenous people -and not only limited to scholars, teachers or people who are perceived as legitimate by systems of accreditation and acknowledgement. In this sense, wider awareness on biological, cultural and linguistic diversity involves several different stakeholders. The main concepts addressed by education
 and awareness around biocultural diversity are the following, rooted in a balanced approach:
-● Diversity - biological, cultural, linguistic - should be introduced in the curriculum in order to foster
-diversity in its complex reality, mixing anthropology, agriculture, ecology, environmental studies
-and social studies.
-● It is key to target children as well as adults and all kinds of groups with education methods
-adapted to the reality and needs of every population regarding the support of biocultural diversity.
-● In this regard it is also urgent to develop new programmes, curricula and content conceived and
-presented in a collaborative way, through a variety of methods, tools, approaches and contents.
-● Alternative learning methods are to be fostered: immersive experiences, mutual visits,
-workshops, games, sustainable technology that have to be ethically used within an
-environmental-centered approach.
-● Regarding learning environments, schools and education spaces should be designed according
-to sustainability needs and reflecting local biocultural diversity. Also the process of learning
-should take part outside of school and other education spaces, when possible, so that
-experiences on biodiversity and culture happen in an environment surrounded by things that
-should be learned, conserved, preserved, supported and developed further.
-● External stakeholders have to be invited to contribute to educational and awareness
-programmes, philosophies and realities.
-● Since visual aspects are very important for the promotion and transmission of ideas regarding
-biocultural diversity, ideas and concepts based on interactive technologies should be supported
-for inspirational artwork and research.
-● Education is here to be conceived as a means to foster, maintain and disseminate the idea of
-diversity as something positive, necessary to preserve, to engage with and to support.
-● Education is also about learning how to share agency and caring among citizens, to be aware of
-the inherent systemic complexity and interconnective nature of diversity, and to know about the
-representations and views of the world that circulate within societies.
-● A respectful balance between education and transmission needs also the analysis and
-questioning of meaning in the broad sense of the word: biases, archetypes, symbols,
 
-representations and stereotypes.
-● Another key is the study and dissemination of concepts of balance and homeostasis, in order to
-understand and conceptualize the link between human societies and their environment.
+* Diversity - biological, cultural, linguistic - should be introduced in the curriculum in order to foster diversity in its complex reality, mixing anthropology, agriculture, ecology, environmental studies and social studies.
+* It is key to target children as well as adults and all kinds of groups with education methods adapted to the reality and needs of every population regarding the support of biocultural diversity.
+* In this regard it is also urgent to develop new programmes, curricula and content conceived and presented in a collaborative way, through a variety of methods, tools, approaches and contents.
+* Alternative learning methods are to be fostered: immersive experiences, mutual visits, workshops, games, sustainable technology that have to be ethically used within an environmental-centered approach.
+* Regarding learning environments, schools and education spaces should be designed according to sustainability needs and reflecting local biocultural diversity. Also the process of learning should take part outside of school and other education spaces, when possible, so that experiences on biodiversity and culture happen in an environment surrounded by things that should be learned, conserved, preserved, supported and developed further.
+* External stakeholders have to be invited to contribute to educational and awareness programmes, philosophies and realities.
+* Since visual aspects are very important for the promotion and transmission of ideas regarding biocultural diversity, ideas and concepts based on interactive technologies should be supported for inspirational artwork and research.
+* Education is here to be conceived as a means to foster, maintain and disseminate the idea of diversity as something positive, necessary to preserve, to engage with and to support.
+* Education is also about learning how to share agency and caring among citizens, to be aware of the inherent systemic complexity and interconnective nature of diversity, and to know about the representations and views of the world that circulate within societies.
+* A respectful balance between education and transmission needs also the analysis and questioning of meaning in the broad sense of the word: biases, archetypes, symbols, representations and stereotypes.
+* A key is the study and dissemination of concepts of balance and homeostasis, in order to understand and conceptualize the link between human societies and their environment.
 
-Who are we
-The first version of this manifesto is the result of a collaborative writing "sprint" held at exploration space
-at the Austrian Academy of Sciences on 23-24 October 2019 in Vienna, co-funded by the projects
-exploreAT!, PROVIDEDH and a dedicated DARIAH-EU theme grant It reflects the discussions,
-agreements, views and perspectives during a content co-creation process by a diverse invited group of
-people who engaged in the first version of this document. We met and worked together during two days
-sharing complementary knowledge from the fields of biology, linguistics, humanities, sustainability,
-sociology, design and computer sciences. As participants we were representing different institutions as
-academic researchers, practitioners and cultural activists with procedences from Austria, Brasil, El
-Salvador, France, Germany, India, Mexico, Portugal, Spain, Sweden. We reflect here the results of the
-manifesto sprint after a second stage of online writing and collaboration open to more participants.
+## Who are we
+
+The first version of this manifesto is the result of a collaborative writing "sprint" held at exploration space at the Austrian Academy of Sciences on 23-24 October 2019 in Vienna, co-funded by the projects exploreAT!, PROVIDEDH and a dedicated DARIAH-EU theme grant It reflects the discussions, agreements, views and perspectives during a content co-creation process by a diverse invited group of people who engaged in the first version of this document. We met and worked together during two days sharing complementary knowledge from the fields of biology, linguistics, humanities, sustainability, sociology, design and computer sciences. As participants we were representing different institutions as academic researchers, practitioners and cultural activists with procedences from Austria, Brasil, El Salvador, France, Germany, India, Mexico, Portugal, Spain, Sweden. We reflect here the results of the manifesto sprint after a second stage of online writing and collaboration open to more participants.
